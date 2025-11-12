@@ -1,0 +1,118 @@
+Saanvi Reddy Kandadi
+
+Email: saanvikandadi@gmail.com | Phone: +91 9154504677 | Location: Hyderabad, Telangana LinkedIn | GitHub | Portfolio
+
+
+
+Professional Summary
+
+Computer Science undergraduate passionate about developing intelligent and scalable systems. Experienced in AI, web development, and data analytics. I thrive on solving real-world challenges through clean code, collaboration, and continuous learning.
+
+Education
+
+Bhojreddy Engineering College for Women, Hyderabad	Aug 2026 (Expected)
+
+Bachelor of Technology in Computer Science	CGPA: 8.83
+
+Sri Chaitanya Junior College, Hyderabad	Jul 2022
+
+Intermediate (MPC)	Percentage: 96.4
+
+Experience
+
+Software Engineer Intern — YugaYatra Retail (OPC) Pvt. Ltd.	Oct 2025 - Present Gaining hands-on experience in web and app development using modern AI tools like Cursor AI and Firebase, designing digital content with Canva, and collaborating with team members via Google Workspace.
+
+Contributing to live projects and exploring freelancing opportunities on Upwork while working on seller portals such as Amazon and Flipkart, enhancing understanding of e-commerce operations.
+
+Technical Skills
+
+Programming Languages: Python, C++, Java, JavaScript, C Web Technologies: HTML5, CSS3, JavaScript, RESTful APIs Data and Databases: MySQL, MongoDB, PostgreSQL
+
+AI/ML Tools and Frameworks: TensorFlow, scikit-learn, OpenCV, NumPy, Pandas, Matplotlib
+
+Version Control and Collaboration: Git, GitHub
+
+Core CS Concepts: Data Structures & Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Computer Networks
+
+Other Skills
+
+Collaboration and teamwork
+
+Team management and leadership
+
+Problem-solving and analytical thinking
+
+Adaptability and flexibility
+
+Public speaking and presentation skills
+
+Multilingual: Fluent in English, Hindi, and Telugu
+
+Certifications
+
+Microsoft – Edunet AI Azure Internship (4 weeks)
+
+Microsoft and AICTE initiative focused on AI model deployment, cloud integration, and cognitive services using Azure.
+
+IBM SkillsBuild Data Analytics Internship
+
+Applied data analysis techniques using Python, Excel, and visualization tools to interpret and solve real-world business problems.
+
+
+
+Duke University – Programming Fundamentals (Coursera)
+
+Gained a strong foundation in algorithms, problem-solving, and software engineering principles through hands-on programming exercises.
+
+Google UX Design Specialization (Coursera):
+
+Completed all seven courses covering UX research, wireframing, prototyping, and high-fidelity design using Figma.
+
+Projects
+
+
+
+Carbon Footprint Tracker
+
+JavaScript, Node.js, Express, MySQL, REST APIs, Chart.js
+
+Developed a full-stack web application enabling users to track and reduce carbon emissions from transport, energy, and daily activities.
+
+Designed and implemented RESTful APIs for user management, emission tracking, and data visualization with an optimized MySQL schema.
+
+Created an interactive and responsive dashboard using Chart.js to visualize users’ carbon footprint trends.
+
+Integrated secure authentication and role-based access control, ensuring data privacy and efficient access management.
+
+Harmony: The Virtual Musical Instruments
+
+Java, MySQL, Spring Boot, ReactJS, Firebase
+
+Built an interactive web platform that simulates musical instruments digitally, allowing users to compose and play music online.
+
+Integrated real-time audio playback using ReactJS and Firebase for a smooth, low-latency experience.
+
+Developed backend services using Spring Boot and MySQL to handle sound data, user preferences, and instrument configurations.
+
+Optimized application performance by caching static resources and reducing load time through asynchronous data handling.
+
+Flashcards Application
+
+Python, HTML, CSS, Django, SQLite, Bootstrap
+
+Built a Django-based web app for creating and reviewing flashcards to improve user learning efficiency.
+
+Designed a responsive UI using Bootstrap for seamless experience across devices.
+
+Implemented dynamic card flipping, progress tracking, and randomized quizzes for effective spaced repetition learning.
+
+Optimized SQLite queries and file-based data storage for lightweight performance and reliability.
+
+Achievements and Activities
+
+Participated in HSBC T-Hub Hackathon 2025, Smart India Hackathon 2024, and GITAM Havana 2025, showcasing innovation and problem-solving under real-world constraints.
+
+Served as Assistant Cultural Coordinator and active member of the College Web Development Club, contributing to event planning and technical initiatives.
+
+Attended workshops and seminars on emerging technologies and software development practices to stay updated with industry trends.
+
